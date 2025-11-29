@@ -10,34 +10,34 @@ A big thank you to all the people who contributed with code, ideas or feedback t
 
 ## Available TikZlings
 
-<a href="./examples/anteater.tex"><img src="./examples/anteater.svg" alt="anteater" height="64"></a>
-<a href="./examples/ape.tex"><img src="./examples/ape.svg" alt="ape" height="64"></a>
-<a href="./examples/bat.tex"><img src="./examples/bat.svg" alt="bat" height="64"></a>
-<a href="./examples/bear.tex"><img src="./examples/bear.svg" alt="bear" height="64"></a>
-<a href="./examples/bee.tex"><img src="./examples/bee.svg" alt="bee" height="64"></a>
-<a href="./examples/bug.tex"><img src="./examples/bug.svg" alt="bug" height="64"></a>
-<a href="./examples/cat.tex"><img src="./examples/cat.svg" alt="cat" height="64"></a>
-<a href="./examples/chicken.tex"><img src="./examples/chicken.svg" alt="chicken" height="64"></a>
-<a href="./examples/coati.tex"><img src="./examples/coati.svg" alt="coati" height="64"></a>
-<a href="./examples/dog.tex"><img src="./examples/dog.svg" alt="dog" height="64"></a>
-<a href="./examples/elephant.tex"><img src="./examples/elephant.svg" alt="elephant" height="64"></a>
-<a href="./examples/hippo.tex"><img src="./examples/hippo.svg" alt="hippo" height="64"></a>
-<a href="./examples/koala.tex"><img src="./examples/koala.svg" alt="koala" height="64"></a>
-<a href="./examples/marmot.tex"><img src="./examples/marmot.svg" alt="marmot" height="64"></a>
-<a href="./examples/meerkat.tex"><img src="./examples/meerkat.svg" alt="meerkat" height="64"></a>
-<a href="./examples/mouse.tex"><img src="./examples/mouse.svg" alt="mouse" height="64"></a>
-<a href="./examples/moles.tex"><img src="./examples/moles.svg" alt="moles" height="64"></a>
-<a href="./examples/owl.tex"><img src="./examples/owl.svg" alt="owl" height="64"></a>
-<a href="./examples/panda.tex"><img src="./examples/panda.svg" alt="panda" height="64"></a>
-<a href="./examples/penguin.tex"><img src="./examples/penguin.svg" alt="penguin" height="64"></a>
-<a href="./examples/pig.tex"><img src="./examples/pig.svg" alt="pig" height="64"></a>
-<a href="./examples/rhino.tex"><img src="./examples/rhino.svg" alt="rhino" height="64"></a>
-<a href="./examples/sheep.tex"><img src="./examples/sheep.svg" alt="sheep" height="64"></a>
-<a href="./examples/sloth.tex"><img src="./examples/sloth.svg" alt="sloth" height="64"></a>
-<a href="./examples/snowman.tex"><img src="./examples/snowman.svg" alt="snowman" height="64"></a>
-<a href="./examples/squirrel.tex"><img src="./examples/squirrel.svg" alt="squirrel" height="64"></a>
-<a href="./examples/turkey.tex"><img src="./examples/turkey.svg" alt="turkey" height="64"></a>
-<a href="./examples/wolf.tex"><img src="./examples/wolf.svg" alt="wolf" height="64"></a>
+<a href="./Examples/anteater.tex"><img src="./Examples/anteater.svg" alt="anteater" height="64"></a>
+<a href="./Examples/ape.tex"><img src="./Examples/ape.svg" alt="ape" height="64"></a>
+<a href="./Examples/bat.tex"><img src="./Examples/bat.svg" alt="bat" height="64"></a>
+<a href="./Examples/bear.tex"><img src="./Examples/bear.svg" alt="bear" height="64"></a>
+<a href="./Examples/bee.tex"><img src="./Examples/bee.svg" alt="bee" height="64"></a>
+<a href="./Examples/bug.tex"><img src="./Examples/bug.svg" alt="bug" height="64"></a>
+<a href="./Examples/cat.tex"><img src="./Examples/cat.svg" alt="cat" height="64"></a>
+<a href="./Examples/chicken.tex"><img src="./Examples/chicken.svg" alt="chicken" height="64"></a>
+<a href="./Examples/coati.tex"><img src="./Examples/coati.svg" alt="coati" height="64"></a>
+<a href="./Examples/dog.tex"><img src="./Examples/dog.svg" alt="dog" height="64"></a>
+<a href="./Examples/elephant.tex"><img src="./Examples/elephant.svg" alt="elephant" height="64"></a>
+<a href="./Examples/hippo.tex"><img src="./Examples/hippo.svg" alt="hippo" height="64"></a>
+<a href="./Examples/koala.tex"><img src="./Examples/koala.svg" alt="koala" height="64"></a>
+<a href="./Examples/marmot.tex"><img src="./Examples/marmot.svg" alt="marmot" height="64"></a>
+<a href="./Examples/meerkat.tex"><img src="./Examples/meerkat.svg" alt="meerkat" height="64"></a>
+<a href="./Examples/mouse.tex"><img src="./Examples/mouse.svg" alt="mouse" height="64"></a>
+<a href="./Examples/moles.tex"><img src="./Examples/moles.svg" alt="moles" height="64"></a>
+<a href="./Examples/owl.tex"><img src="./Examples/owl.svg" alt="owl" height="64"></a>
+<a href="./Examples/panda.tex"><img src="./Examples/panda.svg" alt="panda" height="64"></a>
+<a href="./Examples/penguin.tex"><img src="./Examples/penguin.svg" alt="penguin" height="64"></a>
+<a href="./Examples/pig.tex"><img src="./Examples/pig.svg" alt="pig" height="64"></a>
+<a href="./Examples/rhino.tex"><img src="./Examples/rhino.svg" alt="rhino" height="64"></a>
+<a href="./Examples/sheep.tex"><img src="./Examples/sheep.svg" alt="sheep" height="64"></a>
+<a href="./Examples/sloth.tex"><img src="./Examples/sloth.svg" alt="sloth" height="64"></a>
+<a href="./Examples/snowman.tex"><img src="./Examples/snowman.svg" alt="snowman" height="64"></a>
+<a href="./Examples/squirrel.tex"><img src="./Examples/squirrel.svg" alt="squirrel" height="64"></a>
+<a href="./Examples/turkey.tex"><img src="./Examples/turkey.svg" alt="turkey" height="64"></a>
+<a href="./Examples/wolf.tex"><img src="./Examples/wolf.svg" alt="wolf" height="64"></a>
 
 ## Usage
 
